@@ -1,0 +1,31 @@
+{
+	"name": "@maat-finance/core-v1",
+	"files": [
+		"src",
+		"README",
+		"package.json"
+	],
+	"version": "0.0.6",
+	"dependencies": {
+		"@layerzerolabs/create3-factory": "^3.0.22",
+		"@layerzerolabs/oapp-evm": "^0.0.4",
+		"@maat-finance/management-v1": "^0.1.0",
+		"@openzeppelin/contracts": "^5.0.2"
+	},
+	"devDependencies": {
+		"@layerzerolabs/test-devtools-evm-foundry": "^0.2.12",
+		"husky": "^9.1.1",
+		"prettier": "^3.4.2",
+		"solhint": "^5.0.3"
+	},
+	"scripts": {
+		"prepare": "husky install",
+		"prettier": "npx prettier . !docs/**/* !out/**/* !lib/**/* !deployments/**/* !broadcast/**/* --write",
+		"lint": "npm run lint:src && npm run lint:test",
+		"lint:fix": "npx solhint -c src/.solhint.json --fix --noPrompt src/**/*.sol && npx solhint -c test/.solhint.json --fix --noPrompt test/**/*.sol test/*.sol",
+		"lint:src": "npx solhint -c src/.solhint.json src/**/*.sol src/*.sol",
+		"lint:src:fix": "npx solhint -c src/.solhint.json --fix src/**/*.sol src/*.sol",
+		"lint:test": "npx solhint -c test/.solhint.json test/**/*.sol test/*.sol",
+		"lint:test:fix": "npx solhint -c test/.solhint.json --fix test/**/*.sol test/*.sol"
+	}
+}

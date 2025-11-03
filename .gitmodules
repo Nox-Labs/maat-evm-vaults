@@ -1,0 +1,6 @@
+[submodule "lib/forge-std"]
+	path = lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "lib/maat-strategies"]
+	path = lib/maat-strategies
+	url = https://github.com/Nox-Labs/maat-evm-strategies.git
